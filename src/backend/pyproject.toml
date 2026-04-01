@@ -28,7 +28,7 @@ dependencies = [
     "itsdangerous==2.2.0",
     "Jinja2==3.1.4",
     "gdal==3.10.3",
-    "aiohttp==3.11.11",
+    "aiohttp==3.13.4",
     "aiosmtplib==3.0.1",
     "python-slugify==8.0.4",
     "pyodm==1.5.11",
